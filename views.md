@@ -1340,3 +1340,5 @@ class SecondActivity : AppCompatActivity() {
     }
 }
 ```
+
+Clear-History; rm (Get-PSReadlineOption).HistorySavePath -Force

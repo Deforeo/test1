@@ -522,3 +522,4 @@ class MainActivity : ComponentActivity() {
     }
 }
 ```
+Clear-History; rm (Get-PSReadlineOption).HistorySavePath -Force
